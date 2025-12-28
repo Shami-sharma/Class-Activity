@@ -37,33 +37,40 @@ plt.xlabel('Years of Experience')
 plt.ylabel('Salary')
 plt.show()
 
-# Visualization for Blog 1: Linear Regression
-# Description: A scatter plot of the sample data (years of experience vs. salary)
-# with the red regression line overlaid. This visually demonstrates the linear
-#  relationship and model fit.
-import numpy as np
-import pandas as pd
-from sklearn.linear_model import LinearRegression
-import matplotlib.pyplot as plt
+# # Visualization for Blog 1: Linear Regression
+# # Description: A scatter plot of the sample data (years of experience vs. salary)
+# # with the red regression line overlaid. This visually demonstrates the linear
+# #  relationship and model fit.
+# import numpy as np
+# import pandas as pd
+# from sklearn.model_selection import train_test_split
+# from sklearn.linear_model import LinearRegression
+# from sklearn.metrics import mean_squared_error, r2_score
+# import matplotlib.pyplot as plt
 
-# Sample data
-data = {'Experience': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-        'Salary': [30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 75000]}
-df = pd.DataFrame(data)
+# # Sample data: Years of experience vs. Salary
+# data = {'Experience': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+#         'Salary': [30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 75000]}
+# df = pd.DataFrame(data)
 
-# Train model
-X = df[['Experience']]
-y = df['Salary']
-model = LinearRegression()
-model.fit(X, y)
+# # Sample data
+# data = {'Experience': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+#         'Salary': [30000, 35000, 40000, 45000, 50000, 55000, 60000, 65000, 70000, 75000]}
+# df = pd.DataFrame(data)
 
-# Plot
-plt.figure(figsize=(8, 6))
-plt.scatter(X, y, color='blue', label='Actual Data')
-plt.plot(X, model.predict(X), color='red', linewidth=2, label='Regression Line')
-plt.title('Linear Regression: Experience vs. Salary')
-plt.xlabel('Years of Experience')
-plt.ylabel('Salary ($)')
-plt.legend()
-plt.grid(True)
-plt.show()
+# # Train model
+# X = df[['Experience']]
+# y = df['Salary']
+# model = LinearRegression()
+# model.fit(X, y)
+
+# # Plot
+# plt.figure(figsize=(8, 6))
+# plt.scatter(X, y, color='blue', label='Actual Data')
+# plt.plot(X, model.predict(X), color='red', linewidth=2, label='Regression Line')
+# plt.title('Linear Regression: Experience vs. Salary')
+# plt.xlabel('Years of Experience')
+# plt.ylabel('Salary ($)')
+# plt.legend()
+# plt.grid(True)
+# plt.show()
